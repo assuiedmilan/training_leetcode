@@ -8,44 +8,7 @@ public class BaseballGame
 {
     public int Solution(string[] operations)
     {
-        var record = new Stack<int>();
-
-        foreach (var token in operations)
-        {
-            switch (token)
-            {
-                case "+":
-                {
-                    var x = record.Pop();
-                    var y = record.Peek();
-                    record.Push(x);
-                    record.Push(x + y);
-                    continue;
-                }
-                case "D":
-                {
-                    var x = record.Peek();
-                    record.Push(2 * x);
-                    continue;
-                }
-                case "C":
-                {
-                    record.Pop();
-                    continue;
-                }
-            }
-
-            StringToInt(token, out var r);
-            record.Push(r);
-        }
-
-        var sum = 0;
-        while (record.Count > 0)
-        {
-            sum += record.Pop();
-        }
-
-        return sum;
+        return 0;
     }
 
     static void StringToInt(string s, out int r)

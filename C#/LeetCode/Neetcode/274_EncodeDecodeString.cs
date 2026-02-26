@@ -9,16 +9,11 @@ public class EncodeDecodeString
 
     public string Encode(IList<string> strs)
     {
-        return strs.Count == 0 ? null : string.Join(k_NonUtf8Character, strs);
+        return "";
     }
 
     public List<string> Decode(string s)
     {
-        return s switch
-        {
-            null => [],
-            "" => [""],
-            _ => [..s.Split(k_NonUtf8Character)]
-        };
+        return new List<string>();
     }
 }

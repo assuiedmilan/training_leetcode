@@ -7,14 +7,7 @@ public class SortArray
 {
     public int[] Solution(int[] nums)
     {
-        MaxHeap(nums);
-
-        for (var i = nums.Length - 1; i > 0; i--) {
-            (nums[0], nums[i]) = (nums[i], nums[0]);
-            MaxHeap(nums, i, 0);
-        }
-        
-        return nums;
+        return [];
     }
 
     static void MaxHeap(int[] arr)

@@ -25,29 +25,6 @@ public class RomanToInteger
     
     public int Solution(string s)
     {
-        var numericValue = 0;
-        
-        for( var index = 0; index < s.Length; index++ )
-        {
-            var nextChar = "";
-            if (index < s.Length - 1)
-            {
-                nextChar = s[index + 1].ToString();
-            }
-
-            var currentChar = s[index].ToString();
-    
-            if (k_ValuesMap.TryGetValue(currentChar + nextChar, out var value))
-            {
-                numericValue += value;
-                index++;
-            }
-            else
-            {
-                numericValue += k_ValuesMap[currentChar];
-            }
-        }
-        
-        return numericValue;
+        return 0;
     }
 }

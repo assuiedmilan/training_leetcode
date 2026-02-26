@@ -10,16 +10,14 @@ public class MyHashSet
 
     public void Add(int key)
     {
-        m_Set[key] = true;
     }
 
     public void Remove(int key)
     {
-        m_Set[key] = false;
     }
 
     public bool Contains(int key)
     {
-        return m_Set[key];
+        return false;
     }
 }

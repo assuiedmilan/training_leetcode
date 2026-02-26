@@ -39,15 +39,6 @@ public class ReverseLinkedList
 
     public ListNode Solution(ListNode head)
     {
-        ListNode prev = null;
-        var curr = head;
-        while (curr != null)
-        {
-            var next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
-        }
-        return prev;
+        return null;
     }
 }

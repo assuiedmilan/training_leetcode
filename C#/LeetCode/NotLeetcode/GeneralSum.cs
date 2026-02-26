@@ -11,11 +11,7 @@ public class GeneralSum
     
     public IList<IList<int>> Solution(int[] nums, int target, int combinationSize)
     {
-        if (nums.Length < combinationSize) return m_Ans;
-
-        Array.Sort(nums);
-        NSum(nums, target, combinationSize, []);
-        return m_Ans;
+        return new List<IList<int>>();
     }
 
     void NSum(int[] nums, int target, int combinationSize, IList<int> result)

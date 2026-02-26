@@ -8,27 +8,7 @@ public class MinimizeXor
     
     public int Solution(int num1, int num2)
     {
-        m_FlippedBitsTracker = new bool[32];
-        m_RemainingBitsToFlip = CountSetBits(num2);
-
-        var result = 0;
-
-        for (var i = m_FlippedBitsTracker.Length - 1; i >= 0 && m_RemainingBitsToFlip > 0; i--)
-        {
-            num1 = FlipBit(num1, i, true);
-        }
-        
-        for (var i = 0; i < m_FlippedBitsTracker.Length && m_RemainingBitsToFlip > 0; i++)
-        {
-            if (!m_FlippedBitsTracker[i]) num1 = FlipBit(num1, i, false);
-        }
-
-        for (var i = 0; i < m_FlippedBitsTracker.Length; i++)
-        {
-            if (m_FlippedBitsTracker[i]) result |= 1 << i;
-        }
-        
-        return result;
+        return 0;
     }
     
     static int CountSetBits(int bitmask)
